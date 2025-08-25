@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\SoftvilTech\\Domain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{17F5E98E-FD26-4CBC-8C2B-52EC55567285}|..\\ApplicationAPI\\ApplicationAPI.csproj|c:\\softviltech\\applicationapi\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58ABECD8-566B-4314-9FAF-54EA8682B6DD}|..\\Infrastructure\\Infrastructure.csproj|c:\\softviltech\\infrastructure\\repositories\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94D657DF-2B06-4816-B1E4-46F0B7C913A9}|..\\Application\\Application.csproj|c:\\softviltech\\application\\irepositories\\iinvoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F5E98E-FD26-4CBC-8C2B-52EC55567285}|..\\ApplicationAPI\\ApplicationAPI.csproj|c:\\softviltech\\applicationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "C:\\SoftvilTech\\ApplicationAPI\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "..\\ApplicationAPI\\Controllers\\InvoiceController.cs",
+              "ToolTip": "C:\\SoftvilTech\\ApplicationAPI\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "..\\ApplicationAPI\\Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T05:28:25.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IInvoiceRepository.cs",
+              "DocumentMoniker": "C:\\SoftvilTech\\Application\\IRepositories\\IInvoiceRepository.cs",
+              "RelativeDocumentMoniker": "..\\Application\\IRepositories\\IInvoiceRepository.cs",
+              "ToolTip": "C:\\SoftvilTech\\Application\\IRepositories\\IInvoiceRepository.cs",
+              "RelativeToolTip": "..\\Application\\IRepositories\\IInvoiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T05:25:50.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InvoiceRepository.cs",
+              "DocumentMoniker": "C:\\SoftvilTech\\Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "ToolTip": "C:\\SoftvilTech\\Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T05:18:03.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\SoftvilTech\\ApplicationAPI\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ApplicationAPI\\Program.cs",
+              "ToolTip": "C:\\SoftvilTech\\ApplicationAPI\\Program.cs",
+              "RelativeToolTip": "..\\ApplicationAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:39:03.621Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

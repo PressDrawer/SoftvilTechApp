@@ -1,0 +1,13 @@
+C:\SoftvilTech\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\SoftvilTech\Domain\bin\Debug\net8.0\Domain.runtimeconfig.json
+C:\SoftvilTech\Domain\bin\Debug\net8.0\Domain.dll
+C:\SoftvilTech\Domain\bin\Debug\net8.0\Domain.pdb
+C:\SoftvilTech\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\SoftvilTech\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\SoftvilTech\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\SoftvilTech\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\SoftvilTech\Domain\obj\Debug\net8.0\Domain.dll
+C:\SoftvilTech\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\SoftvilTech\Domain\obj\Debug\net8.0\Domain.pdb
+C:\SoftvilTech\Domain\obj\Debug\net8.0\Domain.genruntimeconfig.cache
+C:\SoftvilTech\Domain\obj\Debug\net8.0\ref\Domain.dll
